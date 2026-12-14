@@ -1,4 +1,4 @@
-# European Option Pricing & Implied Volatility
+# European Option Pricing & Implied Volatility | 2026
 
 This repository prices a European call under the Black-Scholes framework and connects four core components of option valuation: closed-form pricing, Monte Carlo simulation under the risk-neutral measure, analytical Greeks, and implied-volatility inversion.
 
